@@ -37,8 +37,8 @@ except Exception:
 
 from src.agents.pipeline_graph import run_pipeline
 
-import importlib.metadata as md
-st.write({p: md.version(p) for p in ["numpy", "tensorflow", "keras", "ml-dtypes"]})
+#import importlib.metadata as md
+#st.write({p: md.version(p) for p in ["numpy", "tensorflow", "keras", "ml-dtypes"]})
 
 st.set_page_config(
     page_title="Pneumonia Detection (Educational Demo)",
